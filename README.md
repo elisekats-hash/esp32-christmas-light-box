@@ -2,6 +2,13 @@
 
 A rechargeable, remote-controlled Christmas decoration built as a handmade gift. The prototype combines an ESP32-S3, an OLED display, eight decorative LEDs and a buzzer, assembled on two soldered perfboards.
 
+## Circuit Schematic
+
+![Circuit Schematic](hardware/Xmas2026.svg)
+
+[View PDF](hardware/Xmas2026.pdf) |
+[KiCad Source](hardware/Xmas2026.kicad_sch)
+
 ## Features
 
 - Ten OLED animations on a 128 x 64 SH1106 display.
