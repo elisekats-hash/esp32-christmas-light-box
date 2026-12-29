@@ -4,7 +4,7 @@ A rechargeable, remote-controlled Christmas decoration built as a handmade gift.
 
 ## Circuit Schematic
 
-![Circuit Schematic](hardware/Xmas2026.svg)
+![Circuit Schematic](hardware/schematic.png)
 
 [View PDF](hardware/Xmas2026.pdf) |
 [KiCad Source](hardware/Xmas2026.kicad_sch)
