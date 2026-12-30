@@ -2,6 +2,14 @@
 
 A rechargeable, remote-controlled Christmas decoration built as a handmade gift. The prototype combines an ESP32-S3, an OLED display, eight decorative LEDs and a buzzer, assembled on two soldered perfboards.
 
+## Finished Prototype
+
+![Completed Christmas Light Box](images/front.jpg)
+
+| Rear Board | Side Profile |
+| :---: | :---: |
+| ![Rear board](images/rear.jpg) | ![Side profile](images/side.jpg) |
+
 ## Circuit Schematic
 
 ![Circuit Schematic](hardware/schematic.png)
@@ -90,6 +98,18 @@ XmasFinal/
 | ST/REPT | Play, pause or resume music |
 
 Software standby does not disconnect the battery. Unplug the battery and USB for complete power-off.
+
+## Prototyping and Assembly
+
+The circuit was initially assembled and tested on a 
+breadboard before being transferred to two hand-soldered 
+perfboards. The front board houses the OLED, decorative 
+LEDs and IR receiver, while the rear board houses the 
+microcontroller, shift register and buzzer.
+
+| Breadboard Testing | Perfboard Assembly |
+| :---: | :---: |
+| ![Breadboard](images/breadboard.jpg) | ![Soldering](images/soldering.jpg) |
 
 ## Prototype notes
 
