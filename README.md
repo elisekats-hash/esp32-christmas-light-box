@@ -10,6 +10,12 @@ A rechargeable, remote-controlled Christmas decoration built as a handmade gift.
 | :---: | :---: |
 | ![Rear board](images/rear.jpeg) | ![Side profile](images/side.jpeg) |
 
+## Project Demonstration
+
+A demonstration of battery-powered operation, IR remote control, OLED animations, LED effects and buzzer playback.
+
+https://github.com/user-attachments/assets/e90c8a79-cb46-4316-8c88-40f6f30f6625
+
 ## Circuit Schematic
 
 ![Circuit Schematic](hardware/schematic.png)
