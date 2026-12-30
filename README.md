@@ -4,11 +4,11 @@ A rechargeable, remote-controlled Christmas decoration built as a handmade gift.
 
 ## Finished Prototype
 
-![Completed Christmas Light Box](images/front.jpg)
+![Completed Christmas Light Box](images/front.jpeg)
 
 | Rear Board | Side Profile |
 | :---: | :---: |
-| ![Rear board](images/rear.jpg) | ![Side profile](images/side.jpg) |
+| ![Rear board](images/rear.jpeg) | ![Side profile](images/side.jpeg) |
 
 ## Circuit Schematic
 
@@ -109,7 +109,7 @@ microcontroller, shift register and buzzer.
 
 | Breadboard Testing | Perfboard Assembly |
 | :---: | :---: |
-| ![Breadboard](images/breadboard.jpg) | ![Soldering](images/soldering.jpg) |
+| ![Breadboard](images/breadboard.jpeg) | ![Soldering](images/soldering.jpeg) |
 
 ## Prototype notes
 
